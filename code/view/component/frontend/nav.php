@@ -101,6 +101,10 @@ class nav
                     </li>
 
                     <li class="nav-item">
+                        <a class="nav-link" href="/ticket/entry">入口</a>
+                    </li>
+
+                    <li class="nav-item">
                         <a class="nav-link" href="/about">關於哈哥</a>
                     </li>
 
@@ -190,6 +194,9 @@ class nav
             </div> -->
 
           
+
+            <a class="hahaha-mobile-link" href="/ticket">門票系統</a>
+            <a class="hahaha-mobile-link" href="/ticket/entry">入口</a>
 
             <!-- Support -->
             <a class="hahaha-mobile-link" href="https://www.hahaha.com.tw/support/">Support</a>

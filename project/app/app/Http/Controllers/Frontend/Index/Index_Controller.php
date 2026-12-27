@@ -117,7 +117,17 @@ class Index_Controller extends \hahaha\base_ontroller
 
         return response()
             ->view('frontend.index.ticket', ['parameter' => $parameter])
-            ->header('Cache-Control', 'private, max-age=86400');
+            ->header('Cache-Control', 'private, no-cache');
+    }
+
+    public function TicketEntry()
+    {
+        $parameter = \hahaha\parameter::Instance();
+        $parameter->page = new \StdClass;
+        $parameter->page->title = 'hahaha | 入口';
+        $parameter->is_static = false;
+
+        return view('frontend.index.ticket-entry', ['parameter' => $parameter]);
     }
 
     public function TicketShopcart()
