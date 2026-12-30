@@ -1,0 +1,415 @@
+﻿"貼文 ID",發布時間,文字,貼文網址,"媒體資料 JSON"
+10235810415662800_10214622883587740,2019-10-01T00:01:36+0000,雨停再去...,https://www.facebook.com/10235810415662800/posts/10214622883587740,[]
+10235810415662800_10214623938974124,2019-10-01T03:32:37+0000,"幹你媽 垃圾，沒滿一年不能辦...",https://www.facebook.com/10235810415662800/posts/10214623938974124,[]
+10235810415662800_10214624123138728,2019-10-01T04:22:02+0000,媽的!!!垃圾所有政黨!!!要爽要最優先!!!出社會被搞只能靠自己!!!(說不定他們跟著財團一起搞人，不然怎麼求助管道怎麼這麼沒功用),https://www.facebook.com/10235810415662800/posts/10214624123138728,[]
+10235810415662800_10214624501828195,2019-10-01T05:57:33+0000,"幹他媽的笑死XD
+ab.exe c 10~100 n 5000
+echo 123
+
+我的微型框架_vs_ Laravel QPS
+4894~4302___vs_165~156
+
+O .O雖然在補一些架構的東西會更慢拉
+不過目前也差太多了，哈哥隨便打的XD
+預估General Case(Echo)最後大概只會差5倍
+
+遠端測試指令(沒事不要下，我家的電腦CPU會吃50%)
+.\ab.exe -t 60 -n 50000 -kc 100 http://220.134.227.222:8084/
+遠端好像比較慢，127.0.0.1是上面跑用的",https://www.facebook.com/10235810415662800/posts/10214624501828195,"[{""media_type"":""link"",""url"":""https://l.facebook.com/l.php?u=http%3A%2F%2F220.134.227.222%3A8084%2F&h=AUBRh47WpoxYsRB4Vm5fadCbaiPyZ94u00iDXAEBt3DcsYDFLIJTahMLQrGVP00UDY2UhADPr7hQekx0VTgOSKzevsKjz9W2ip8RMsqbXZDbfcbahpbPDCtV7CmKuQ&s=1""}]"
+10235810415662800_10214624601550688,2019-10-01T06:35:30+0000,"O .O 我涼拉...",https://www.facebook.com/10235810415662800/posts/10214624601550688,[]
+10235810415662800_10214624754354508,2019-10-01T07:21:33+0000,"hahaha php framework
+放Github就好，就不整入我的svn kernel庫了，
+授權限制條件外，採用MIT
+公開，但是不准改我kernel文件",https://www.facebook.com/10235810415662800/posts/10214624754354508,[]
+10235810415662800_10214624794075501,2019-10-01T07:34:24+0000,"看樣子C++ & PHP差在哪...
+差在PHP沒有多執行緒阿...
+O .O",https://www.facebook.com/10235810415662800/posts/10214624794075501,[]
+10235810415662800_10214625210085901,2019-10-01T09:07:59+0000,"可能大家對粗的定義不一樣，沒關係，分開吧...
+O .O",https://www.facebook.com/10235810415662800/posts/10214625210085901,[]
+10235810415662800_10214626868767367,2019-10-01T14:42:37+0000,"hahaha 5 Protected
+1. AOI(hahahalib)
+2. OBS - iForm(A_A_lib)
+3. C++ Web Framework(A_A_lib)
+4. PHP Web Framework(php_hahaha_framework)
+5.  PHP Web Framework(Laravel)
+
+其中Laravel(神主牌)是最後的底線...
+O .O",https://www.facebook.com/10235810415662800/posts/10214626868767367,[]
+10235810415662800_10214632234541508,2019-10-02T09:31:58+0000,"'@@ 幹 傳說中的php套版hello word
+Opcache 10ms 
+No Opcache 15ms
+看樣子有機會",https://www.facebook.com/10235810415662800/posts/10214632234541508,[]
+10235810415662800_10214638188570355,2019-10-03T05:22:04+0000,"php hahaha_route : 
+token查找
+// 階層式查找(Token)
+// 為求快，絕對的先找，找到了就成功
+// 查找規則 : 絕對(xxx) > 參數(ha[]) > 可變(...)
+// 參數外不可有東西，不然視為不是參數",https://www.facebook.com/10235810415662800/posts/10214638188570355,[]
+10235810415662800_10214639292437951,2019-10-03T10:13:53+0000,"'@@ 剛用127.0.0.1 + laravel + opcache
+其實laravel跑我的首頁也不用40ms
+
+我之前把他想的太慢了，其實說實在的也是夠快了...
+一般套版叫客戶多付一點，開個Opcache也是嚇嚇叫..
+
+我再弄個爛招...，我猜大概只要25~30ms
+
+我跟他的差別大概只在......
+O .O 我涼阿...
+b",https://www.facebook.com/10235810415662800/posts/10214639292437951,"[{""media_type"":""link"",""url"":""https://l.facebook.com/l.php?u=http%3A%2F%2F127.0.0.1%2F&h=AUD4YpNMs2bBRhp7FGLT6imFtBoPzpMYjPSJ-_tCEuDUA87w3M7b-TNoX4KboobhrGX1WDX8zB1OLnCLFzdUDkGRessCUneJHobEClaoXGTKpjraNtm6kQNC03WOFQ&s=1""}]"
+10235810415662800_10214639303598230,2019-10-03T10:18:38+0000,"O .O 好梗!!!沒有五百也有二百五",https://www.facebook.com/10235810415662800/posts/10214639303598230,[]
+10235810415662800_10214639739809135,2019-10-03T11:58:17+0000,"php hahaha framework
+",https://www.facebook.com/10235810415662800/posts/10214639739809135,"[{""media_type"":""link"",""media"":{""image"":{""height"":179,""src"":""https://external.frmq5-1.fna.fbcdn.net/emg1/v/t13/2684909395973010059?_nc_oc=AdqYzvhdk-g2YpzTKv2rX17TCs4iGZoA9JPFiTWjEktkUoQEvJjTH6BvOzT45xevv9E&url=https%3A%2F%2Favatars2.githubusercontent.com%2Fu%2F16932463%3Fs%3D400%26v%3D4&fb_obo=1&utld=githubusercontent.com&_nc_sid=ef6713&_nc_ht=external.frmq5-1.fna.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p179x179_q75_tt6&ccb=18-1&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&edm=ACwmWnUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKI_RgRFS3AvSlrxPF1AIpUejDyhou0tiEwxfbTzmxwAb7v-GYLOXvrIJf9M0Xith2bWzqFNnt8JQ&_nc_enc=Uye_0UUr7hYfmJKtJEfkWvQyer_xXyCjEu_AAJrPFns90IXFyfQYNaDwTZBjjOVHCHqcsfCGcb0oSndK6FH7-JZWujdJ_BycfqAJVQz0Tm7dwC0&oh=06_Q3_GAZBVFvQEZiNtmmff1psUQhnnCrMUBRbVaMdBpkS-1h3m&oe=6B31DAB2"",""width"":179}},""url"":""https://l.facebook.com/l.php?u=https%3A%2F%2Fgithub.com%2Fhahaha0417%2Fphp_hahaha_framework&h=AUB1IQIW0zn6ZH9SWDO8nRjOwTQI0UtDJ-rhFOsm_Zlu57FHIPjeAbBmtu7vCGW9-JMfOSFxPDsROzw7WLCLdpUpDyktV_zfPQOvXGus_um8KicjTF0xnw9wxE7z2w&s=1""}]"
+10235810415662800_10214651669627373,2019-10-05T03:06:58+0000,"幹 好強的藍光...",https://www.facebook.com/10235810415662800/posts/10214651669627373,[]
+10235810415662800_10214652698653098,2019-10-05T06:14:32+0000,"哈哈哈 我速QLC救星
+@@ 剛幫QLC SDD找到用途了
+
+基於現在保固模式下，將編譯物件檔放在QLC SDD
+
+大量編譯下操死他...
+壞掉就保固內換新XD
+
+O .O nice，看樣子QLC要解禁惹~~~",https://www.facebook.com/10235810415662800/posts/10214652698653098,[]
+10235810415662800_10214652732973956,2019-10-05T06:23:55+0000,"10G交換器出來就是傳說中的雞姦了...
+O .O 三人行是基本的...未來是PUMA的天下...",https://www.facebook.com/10235810415662800/posts/10214652732973956,[]
+10235810415662800_10214652985420267,2019-10-05T07:28:45+0000,"幹死QLC的策略 : 
+1. 下載
+2. 編譯程式物件
+3. TEMP檔
+4. 公共用裝微軟...
+5. 公共使用...
+
+幹...QLC真的是PUMA...",https://www.facebook.com/10235810415662800/posts/10214652985420267,[]
+10235810415662800_10214658559959627,2019-10-06T00:29:56+0000,"QLC是PUMA...PLC大概是沙灘了...
+陽光 X 美女 X 比基尼
+
+看樣子我可能只當QLC是PUMA
+當製程提升，我找更多人來幹你...
+
+PLC時代我猜大概我會換掉D槽...那沒利潤了...我猜是另一個思維了...",https://www.facebook.com/10235810415662800/posts/10214658559959627,[]
+10235810415662800_10214660986620292,2019-10-06T09:01:46+0000,"'= .= 其實linux並沒有比較高級
+原本以為rsync會自動同步
+
+結果跟windows一樣是定時同步...
+windows也有...
+
+剛發現DiskInfo還有硬碟警示功能
+這樣其實丟資料很低了
+
+其實我的AIO建置模式比NAS還強還穩...
+
+我本機 X 備份 X 異地 X 雲端(重要資料)備份其實很夠了...
+有監測硬碟健康的功能...以後我半年簡單時戳，一年整理，這樣就可以了
+掉資料太難了...",https://www.facebook.com/10235810415662800/posts/10214660986620292,[]
+10235810415662800_10214660997740570,2019-10-06T09:05:09+0000,"以後要靠AMD & LINUX...
+
+讓我有便宜的Intel & Windows...
+使用 X 賺錢 X 泡馬子...
+
+我要當個忠實的粉絲...",https://www.facebook.com/10235810415662800/posts/10214660997740570,[]
+10235810415662800_10214661366389786,2019-10-06T10:39:38+0000,"幹 10G Switch原來國外已經在賣了...
+
+原來台灣還沒上市...
+
+其實PUMA今年應該已經被幹死了XD",https://www.facebook.com/10235810415662800/posts/10214661366389786,[]
+10235810415662800_10214661478712594,2019-10-06T11:05:06+0000,"'@@ 最近PTT有在討論我嗎
+
+我發現Blogger有PTT在看
+看一陣子了...
+
+有人可以說花生惹什麼事嗎
+
+我要一份PHP後端工作Q_Q",https://www.facebook.com/10235810415662800/posts/10214661478712594,[]
+10235810415662800_10214675923793712,2019-10-08T11:36:07+0000,"幹你娘 台北找不到PHP工作的話又要失業了...QQ",https://www.facebook.com/10235810415662800/posts/10214675923793712,[]
+10235810415662800_10214675973994967,2019-10-08T11:50:16+0000,"方針 :
+反鴻海反宏達電...
+然後努力活下去...
+回去加到php hahaha framework裡
+O .O",https://www.facebook.com/10235810415662800/posts/10214675973994967,[]
+10235810415662800_10214682320473625,2019-10-09T10:14:13+0000,"哈 爽 
+2ms進入controller
+10ms首頁看樣子綽綽有餘~~~
+
+hahaha_route
+
+""""\ ^O^ /"""" 成功",https://www.facebook.com/10235810415662800/posts/10214682320473625,[]
+10235810415662800_10214682740804133,2019-10-09T11:40:46+0000,"php hahaha framework  vs laravel framework
+
+環境 : 
+i5 7400 127.0.0.1
+php 7.2 + Opcache
+apcehe ab test
+
+性能比 : 
+QPS 3395 / 159 = 21倍
+
+預估(hahaha route初步完成) : 
+同樣顯示hahaha首頁
+我的框架約快5~10倍",https://www.facebook.com/10235810415662800/posts/10214682740804133,"[{""media_type"":""album"",""media"":{""image"":{""height"":720,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/72305146_10214682704483225_1284458193761599488_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0lolm10yxWIQ7kNvwEamA9L&_nc_oc=AdpEXLR3RHf_85DocbdrSBqqtY4zFkTQK3KVg73bYhj_oIFbb0teI_10gbhzMVpz5Yg&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQK7uDnp4zbapu2IGap-y9xpZgXfUTdJMoVLC3uXpDtOXHW1brn_7t78Ezttevb7AT3SpMCchBeWnA&oh=00_AQVyRttZ-dPzfT5Wow9l5rH8tT04LzND_01mH4yPfmLQPA&oe=6B5772B5"",""width"":723}},""url"":""https://www.facebook.com/10235810415662800/posts/10214682740804133"",""subattachments"":{""data"":[{""description"":""laravel (空頁面)\n5000 次 \n並行 10"",""media"":{""image"":{""height"":720,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/72305146_10214682704483225_1284458193761599488_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0lolm10yxWIQ7kNvwEamA9L&_nc_oc=AdpEXLR3RHf_85DocbdrSBqqtY4zFkTQK3KVg73bYhj_oIFbb0teI_10gbhzMVpz5Yg&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQKfQkUgtDZzPFixVgPXXDnOOHvRiFN6ON8VC9wEsl25-AZuqoCUHt1kAFmeZj-Fu6V5FqLGsZD5kQ&oh=00_AQX6Z7Siwf6IRC6hLZgdSOoY3pu40uQ9t9eIxrztD6h-OA&oe=6B5772B5"",""width"":723}},""target"":{""id"":""10214682704443224"",""url"":""https://www.facebook.com/photo.php?fbid=10214682704443224&set=a.10203971896319715&type=3""},""type"":""photo"",""url"":""https://www.facebook.com/photo.php?fbid=10214682704443224&set=a.10203971896319715&type=3""},{""description"":""php hahaha framework (空頁面)\n50000 次 \n並行 5"",""media"":{""image"":{""height"":783,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/72094070_10214682704563227_6466348846409580544_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iQuerH2Kof8Q7kNvwGJIteO&_nc_oc=AdqUu3fLcbUyvFKnWu9sJnT8X7nnOeMGRr4VL0-khHm3ZQGm3Rgog1jvJIg3bsH5ua4&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQLcNsn__0HvQgpD1BDmfBx6exsDyoQMdAViRegt8TJ0WKjgLh5e0OK2Hj4G9mOKtTj-ciegimRDZQ&oh=00_AQWKeTXgqpDxgIUEg53qnEAe4NKdFem-cDLzRE9YF1yjaQ&oe=6B574709"",""width"":652}},""target"":{""id"":""10214682704523226"",""url"":""https://www.facebook.com/photo.php?fbid=10214682704523226&set=a.10203971896319715&type=3""},""type"":""photo"",""url"":""https://www.facebook.com/photo.php?fbid=10214682704523226&set=a.10203971896319715&type=3""},{""description"":""php hahaha framework (空頁面)\n50000 次 \n並行 10"",""media"":{""image"":{""height"":781,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/72549742_10214682704643229_1056916070574587904_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=e8gLGuzG6i0Q7kNvwHpbPjE&_nc_oc=Adri9PaqvkijbBuaMzWOR5g2zRn7McRtj2hno9ISb_24yEzsCQk_ha5fcM8gBi0a6EE&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQKtDd9_UlrNauZDrYRZx77jt-xYb4NvM43xYCujDS_pdJvD4qY-TGqQN8_sJ5dEtxlvRNHJVq1RJw&oh=00_AQVCj64U3GpMA6APaOPA4ANs3uV09aKzknZZO1e8BF9CmQ&oe=6B576F53"",""width"":612}},""target"":{""id"":""10214682704603228"",""url"":""https://www.facebook.com/photo.php?fbid=10214682704603228&set=a.10203971896319715&type=3""},""type"":""photo"",""url"":""https://www.facebook.com/photo.php?fbid=10214682704603228&set=a.10203971896319715&type=3""},{""description"":""php hahaha framework (空頁面)\n50000 次 \n並行 100"",""media"":{""image"":{""height"":762,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/71801406_10214682704963237_8290060155781906432_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-uz53JwxynwQ7kNvwHh1pBC&_nc_oc=AdoERBHVRifWyi3PKyVojlrOTzBACRt25AjfWBe4V0_a2ABsDHAYuSTg3vrRNrgvvHM&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQKyniRye11_s16dmuEqaDXpG0RSWFV8JiYdXaSb4tZoRBZn5-9Py5oHU8tGXND2ni3VDO5QOkQ0uA&oh=00_AQVDSKKIMdUGXmUKUTNNDvIhFaECJi1_w7SQ9AJSp9PZ2g&oe=6B577A0A"",""width"":720}},""target"":{""id"":""10214682704923236"",""url"":""https://www.facebook.com/photo.php?fbid=10214682704923236&set=a.10203971896319715&type=3""},""type"":""photo"",""url"":""https://www.facebook.com/photo.php?fbid=10214682704923236&set=a.10203971896319715&type=3""}]}}]"
+10235810415662800_10214688939079086,2019-10-10T08:45:20+0000,"O .O 成功!!! Route + 帶參數控制器
+b",https://www.facebook.com/10235810415662800/posts/10214688939079086,[]
+10235810415662800_10214689536294016,2019-10-10T11:19:21+0000,"'- 超快速參數Route(TTFB 5ms) - 
+靜態路由 : 
+http://220.134.227.222:8084/web/aaa/sss/vvv/web/aaa/sss/vvv
+參數路由 : 
+http://220.134.227.222:8084/web/aaa/sss/vvv/web/aaa/sss/vvv/ccc
+其中參數路由兩個aaa是參數，可以替換任意字串
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214689536294016,"[{""media_type"":""link"",""url"":""https://l.facebook.com/l.php?u=https%3A%2F%2Ftinyurl.com%2Fy26ng4c6&h=AUCG_i-YjRKFFsk1RNYUlPpOI6SM2bhyYu8_wUlnvxjwHyrZ-tdvidd6IAR9Gv-6WT7L31J1iotm8DIvp0RRnIfTr2LVXFASyH2LZqZA-iH-mHER6UGQo5Ctd65gUA&s=1""}]"
+10235810415662800_10214689978745077,2019-10-10T12:44:50+0000,"拉基緩存，看樣子，我的框架跟其他框架差在長度和粗度以及...我涼拉...
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214689978745077,[]
+10235810415662800_10214690006065760,2019-10-10T12:52:16+0000,"大家定義不一樣...
+
+可能正統強者要複雜 & 扎實
+不像哈哥小弟我簡單 & 鬆散
+
+O .O 難怪我這麼弱~~~",https://www.facebook.com/10235810415662800/posts/10214690006065760,[]
+10235810415662800_10214690669922356,2019-10-10T14:29:03+0000,"幹 他X的 
+
+我還以為其他站為什麼變這麼快
+以為是架站的有做快取...
+結果好像是網路提供者的快取...
+我還以為華碩官網換新核心了...這兩年變超快...
+
+幹!!被騙死了>Q<",https://www.facebook.com/10235810415662800/posts/10214690669922356,[]
+10235810415662800_10214696576830025,2019-10-11T10:56:02+0000,"摔到了，先治療...QQ
+禮拜一開始投履歷...",https://www.facebook.com/10235810415662800/posts/10214696576830025,[]
+10235810415662800_10214697241686646,2019-10-11T12:57:00+0000,"幹 我竟然開始使用垃圾帳號了
+為了測試VPS...",https://www.facebook.com/10235810415662800/posts/10214697241686646,[]
+10235810415662800_10214698117908551,2019-10-11T15:51:28+0000,"其實為什麼叫
+php hahaha framework...
+因為未來假設有hahaha framework，他核心是c++...
+
+根據我Github上面的敘述...
+php hahaha framework，實際是
+php hahaha framework(lite) & composer
+php hahaha framework -> 1
+composer -> 0
+
+傳說中的肉棒 & 後宮...
+哪系挖五書耀，丟七璀妹子呵呵阿愛愛...(大心)
+哪系挖尬一，看愛幾P丟幾P...
+粽店系，棒棒基烏基支...
+
+拎杯僧齁送，其他男優才可以進場...
+o .o
+b",https://www.facebook.com/10235810415662800/posts/10214698117908551,[]
+10235810415662800_10214712598070546,2019-10-13T09:55:31+0000,"舒暢~~~QPS 3300~4300
+和原生PHP差1000~1500!!!
+原來PHP也蠻快的~~~
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214712598070546,[]
+10235810415662800_10214712970799864,2019-10-13T11:24:33+0000,"說真的 兩個禮拜前我還覺得composer autoload很好了
+
+結果，我寫完一條套版主流程架構...
+想到他在laravel載入composer 那堆class map要5ms...
+其實相對太慢了...可能最終解只有靜態路由了...
+
+假設我這是成功的
+mysq速度可能在我架構下，其實可能也不夠快
+
+ 哭哭",https://www.facebook.com/10235810415662800/posts/10214712970799864,[]
+10235810415662800_10214714150189348,2019-10-13T15:01:01+0000,"O .O C# 加油!!!",https://www.facebook.com/10235810415662800/posts/10214714150189348,[]
+10235810415662800_10214719254876962,2019-10-14T04:58:32+0000,幹你娘，域名被禁...看樣子要花錢才能測試facebook...,https://www.facebook.com/10235810415662800/posts/10214719254876962,[]
+10235810415662800_10214720160059591,2019-10-14T09:20:19+0000,"""""\ ^O^ /"""" 成功
+5ms TTFB超快速Line Bot回復(在server附近的速度，server在我台中家)
+
+測試指令 : 
+text
+image
+multiple
+Audio
+Video
+
+刷二維條碼可進Line Bot",https://www.facebook.com/10235810415662800/posts/10214720160059591,"[{""media_type"":""photo"",""media"":{""image"":{""height"":360,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/72226064_10214720154339448_3907276983490314240_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7F3hD4nCV0YQ7kNvwEhxqrS&_nc_oc=Adp6tx_XOYt6II3thLz2ImL9y3hFaUqlj1_hU4xfNkmW9CVFG9tvXdwsbDAjKrp9EfA&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQJSsZpPBZaSI07R3L9GBJbhI3v_8BW5cBj4XrkDNpvFLTVAHuYS-T4Jak2eA_8_SI99-VR3QVhJBQ&oh=00_AQV9bsy5GT6e0zD7q3ONM_pdJiSb-V_MGVgkMY1mK4rE-A&oe=6B576AAD"",""width"":360}},""url"":""https://www.facebook.com/photo.php?fbid=10214720154299447&set=a.10203971896319715&type=3""}]"
+10235810415662800_10214726619741079,2019-10-15T06:03:48+0000,"O .O
+b",https://www.facebook.com/10235810415662800/posts/10214726619741079,"[{""media_type"":""photo"",""media"":{""image"":{""height"":591,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/72686807_10214726619141064_8347084982031745024_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ropTeCWSP4cQ7kNvwG6CtP6&_nc_oc=AdofEQbwgQKa8q02Wt69-6ihV-q6G_CAeLCZzC4o7QDyST4w5XWLzw15ciaiNm1-WSQ&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQIEZ6azIwRzTzAcUerPx---C1a7OMD8WeDXYO8SFDBr83Kjz5uhaPNWnOMf3xcHLb9WqEim1IB0EA&oh=00_AQVJID5uZ8SXmG0xYh_VGyV2HJ3CJvwmc0bPiyB3p0U3Cw&oe=6B57642F"",""width"":351}},""url"":""https://www.facebook.com/photo.php?fbid=10214726619101063&set=a.10203971896319715&type=3""}]"
+10235810415662800_10214727525963734,2019-10-15T10:43:48+0000,"O .O 豆漿濃拉!!!",https://www.facebook.com/10235810415662800/posts/10214727525963734,[]
+10235810415662800_10214734137089008,2019-10-16T08:10:46+0000,"'@_@ 說真的，各國示威其實都差不多...
+
+互相效法完了...還真的蠻像的...
+台灣香港人其實太溫和了...
+
+當政者幹話一堆...金融為首...
+畫大餅講幹話...屢試不爽...
+
+假設世界同步...該回歸真實的反應了...
+對當局者惡搞太包容了...
+弄人就弄人...在那邊裝死...影帝喔...
+有論述就算了...講幹話咧???
+
+有機會讓你們嘗嘗哈哥的鋼鐵肉棒!!!!!!!!!!!!!",https://www.facebook.com/10235810415662800/posts/10214734137089008,[]
+10235810415662800_10214734713423416,2019-10-16T10:32:50+0000,"藍紅黃白橘...無色...部分綠...假無黨籍...
+傳說中的泛藍...
+
+加起來過半看起來就完蛋了...",https://www.facebook.com/10235810415662800/posts/10214734713423416,[]
+10235810415662800_10214734785065207,2019-10-16T10:49:14+0000,"請參考過往做為以及實現率...
+
+O .O 說真的!!!豆漿有哈哥濃嗎??????",https://www.facebook.com/10235810415662800/posts/10214734785065207,[]
+10235810415662800_10214735798970554,2019-10-16T14:03:52+0000,"哈哥關聯惹~~~等東風中~~~這次是誰要點火?
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214735798970554,[]
+10235810415662800_10214753111403354,2019-10-17T09:47:10+0000,快捷翻譯,https://www.facebook.com/10235810415662800/posts/10214753111403354,"[{""media_type"":""photo"",""media"":{""image"":{""height"":679,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/72361683_10214753110643335_4883938665266413568_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zhlOH3UpLuEQ7kNvwGZpHwg&_nc_oc=Adq3rIwUa-cRMKmGUnyN0WCc1m5BU6ZlPLW8VBCsudjS_7qs2R131ENQVXTIlzGaiEs&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQJXh_tXivIOI3BC_EoMkBlaeH5YCFmAPn9JXdyHGnvjnQ8snnTy0PDO2DykzdE3HzcPLIuTBZgAog&oh=00_AQW5oGIPo3kg6GzZylLfntrnl_R8ECL-ceW_6uR7xWnjJQ&oe=6B577CA9"",""width"":1437}},""url"":""https://www.facebook.com/photo.php?fbid=10214753110603334&set=a.10203971896319715&type=3""}]"
+10235810415662800_10214759122953639,2019-10-18T04:57:51+0000,"拎娘咧...PHP
+Log 主要只有MonoLog...
+Orm 不是要綁框架，就只有Doctrine可選...
+其他選擇可能有問題...
+
+這算是可以選擇嗎...",https://www.facebook.com/10235810415662800/posts/10214759122953639,[]
+10235810415662800_10214760749394299,2019-10-18T11:22:58+0000,"O .O 明天洗廁所",https://www.facebook.com/10235810415662800/posts/10214760749394299,[]
+10235810415662800_10214761051641855,2019-10-18T12:16:38+0000,"拎娘咧!!
+刻玩php hahaha framework主流程
+我試著優化...
+我看到跟C++一樣的狀況...
+
+ - 說真的 -
+php是最棒的語言...
+namespace是沒用的...
+指標為了modern，要拿掉...
+不要學C++...
+多重繼承要拿掉...
+不用C++研究硬件底層的消耗...
+多執行緒很爛...
+ - 777 -",https://www.facebook.com/10235810415662800/posts/10214761051641855,[]
+10235810415662800_10214761105083191,2019-10-18T12:22:27+0000,"O .O 主流",https://www.facebook.com/10235810415662800/posts/10214761105083191,[]
+10235810415662800_10214761753259395,2019-10-18T14:13:53+0000,"TOT 幹死我吧!!!這樣我才會好好的用Laravel幫各位大大做大事~~~",https://www.facebook.com/10235810415662800/posts/10214761753259395,[]
+10235810415662800_10214762129228794,2019-10-18T15:20:47+0000,"我的php hahaha framework，就讓他錯到底吧
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214762129228794,[]
+10235810415662800_10214766168689778,2019-10-19T03:07:15+0000,"拎娘咧 國立碩士開30K還不會錄取
+PHP產業台灣領導人(管理者)是哪位???
+
+沒有底線職缺嗎???
+賣嘎挖度丟凸",https://www.facebook.com/10235810415662800/posts/10214766168689778,[]
+10235810415662800_10214766351494348,2019-10-19T03:45:50+0000,"說真的，開Opcache的狀況下...
+
+ - Laravel -
+快8倍...OoO
+
+ - php hahaha framework - 
+不好說...壞掉了...Q_Q
+
+輸惹...TOT
+快錄取我，哈哥會好好用Laravel幫你們套版的...",https://www.facebook.com/10235810415662800/posts/10214766351494348,[]
+10235810415662800_10214766679462547,2019-10-19T05:12:28+0000,"'@@ 剛看我的Linebot有1000多次點擊...
+
+>O<oOO
+各位大大，口不口已幫我找PHP後端的工作...快餓死惹...快救救我...
+
+指令
+time
+口已看到我的PHP運算時間...",https://www.facebook.com/10235810415662800/posts/10214766679462547,[]
+10235810415662800_10214768739234040,2019-10-19T13:17:32+0000,"影子...都是影子...
+
+看樣子穩定後...
+我要推我的Ha Style惹...
+
+業務邏輯是什麼...我的肉棒...
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214768739234040,[]
+10235810415662800_10214774851026831,2019-10-20T05:14:02+0000,"不是我愛靠北...size真的不一樣!!!
+
+O .O 大GG，幹她媽真粗!!!!!!",https://www.facebook.com/10235810415662800/posts/10214774851026831,[]
+10235810415662800_10214775564644671,2019-10-20T07:44:55+0000,"碰到硬件就是慢...越低階的越慢...
+雖然硬件不影響QPS...多並行就可以了...
+
+只要有處理就有消耗...
+其實我還是覺得composer的套件應該像我一樣用reference刻...
+
+目前的狀況...要超快...composer原則上只能規劃在應用層...不能當核心...除非只想要快...",https://www.facebook.com/10235810415662800/posts/10214775564644671,[]
+10235810415662800_10214775929493792,2019-10-20T09:01:36+0000,"...時代變了...
+
+doctrine 2根本跟doctrine 1不一樣...",https://www.facebook.com/10235810415662800/posts/10214775929493792,[]
+10235810415662800_10214776285222685,2019-10-20T10:11:19+0000,"Doctrine 2太依賴Opcache了...
+
+沒有Opcache，我使用Doctrine 2也破60ms + ...
+我框架的1.2倍時間...
+
+說真的，沒將他當作kernel是正確的...",https://www.facebook.com/10235810415662800/posts/10214776285222685,[]
+10235810415662800_10214782088727769,2019-10-21T04:06:17+0000,"doctrine 2的Model好漂亮...
+\ *O* /",https://www.facebook.com/10235810415662800/posts/10214782088727769,[]
+10235810415662800_10214783911173329,2019-10-21T11:30:25+0000,"原來我一直喜歡的是我的那話兒...
+
+O .O 寶貝!!!哈哥棒嗎?",https://www.facebook.com/10235810415662800/posts/10214783911173329,[]
+10235810415662800_10214789970284803,2019-10-22T08:38:44+0000,"傳說中的localhost TTFB 50 ms套版看樣子沒問題~~~
+
+O .O 哈哈哈",https://www.facebook.com/10235810415662800/posts/10214789970284803,[]
+10235810415662800_10214796588690259,2019-10-23T07:18:08+0000,"原來脫歐草案過了
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214796588690259,[]
+10235810415662800_10214798554459402,2019-10-23T14:37:50+0000,"少康變質了
+
+好恐怖的統媒...哈哥不要走後門...我要從後面來...
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214798554459402,[]
+10235810415662800_10214805358949510,2019-10-24T15:35:46+0000,"O .O 有人想吃哈哥的肉棒嗎",https://www.facebook.com/10235810415662800/posts/10214805358949510,[]
+10235810415662800_10214811016610948,2019-10-25T11:14:25+0000,"TOT 幹!!!被Doctrine拖累...
+TTFB 只有10 ~ 20ms
+
+馬的...根本全部流程要用原生php刻
+或走記憶體才可以壓10ms
+
+當資料庫的時間算進來...根本沒有差距...
+
+看樣子套版各框架其實開Opcache後差距不大...",https://www.facebook.com/10235810415662800/posts/10214811016610948,[]
+10235810415662800_10214811058611998,2019-10-25T11:24:13+0000,"對C++而言...PHP...根本玩具...
+
+看樣子PHP混口飯吃就好了...不要再深入了...
+
+我找PHP初階工作還沒人要...
+幹你娘=.=凸",https://www.facebook.com/10235810415662800/posts/10214811058611998,[]
+10235810415662800_10214811095612923,2019-10-25T11:32:04+0000,"如果我要快根本就是起一個Server
+假設該Server不會當掉...
+
+我直接用Server從記憶體吐資料...
+
+Linux沒視窗開發...看樣子沒救了...
+要不是現在沒錢...拎背根本不想碰Linux...
+幹!!!",https://www.facebook.com/10235810415662800/posts/10214811095612923,[]
+10235810415662800_10214811350779302,2019-10-25T12:18:14+0000,"O .O 舒暢!!!偶有兩個沒打完的框架 ㄏㄏㄏ",https://www.facebook.com/10235810415662800/posts/10214811350779302,[]
+10235810415662800_10214816738193984,2019-10-26T05:11:13+0000,"O .O Laravel才是對的，我喜歡錯不行嗎?",https://www.facebook.com/10235810415662800/posts/10214816738193984,[]
+10235810415662800_10214817778499991,2019-10-26T08:38:27+0000,"XXX : TTFB快沒有用...資料庫優化就回來了...
+我 : Laravel照你這樣說很OK啊...
+XXX : 我QPS 2000...在文書機上...
+O .O 看樣子我最差...他No. 1...",https://www.facebook.com/10235810415662800/posts/10214817778499991,[]
+10235810415662800_10214817793300361,2019-10-26T08:43:58+0000,"以後有人Cost Down...就給他最棒的Laravel...
+
+O .O",https://www.facebook.com/10235810415662800/posts/10214817793300361,[]
+10235810415662800_10214819278857499,2019-10-26T14:14:06+0000,"無黨籍...三類政黨...一半不是藍就是綠???
+
+人不要臉天下無敵???
+傳說中底下關係綁好...不是藍綠也沒關係???
+反正是固定組織統領???
+
+這次泛藍過半看樣子就完了...
+泛藍指的是藍紅黃白...部分綠...無色...
+
+特色...我猜是金融 or 財團相關???
+
+幹你媽...金融...財團...講幹話就可以了???
+99.999%騙到再說???",https://www.facebook.com/10235810415662800/posts/10214819278857499,[]
+10235810415662800_10214819381060054,2019-10-26T14:27:02+0000,"O .O 說真的...我不信...你能再創雄風...",https://www.facebook.com/10235810415662800/posts/10214819381060054,[]
+10235810415662800_10214826524878645,2019-10-27T10:41:49+0000,,https://www.facebook.com/10235810415662800/posts/10214826524878645,"[{""media_type"":""photo"",""media"":{""image"":{""height"":574,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/72684692_10214826523198603_6894990568280031232_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ahMCW98FemYQ7kNvwFuAc7q&_nc_oc=AdrEsKqF5YjyofjLrwNW4s6nNErMcoJp4_AHaDbt8xo6P2kImyNDS4gJObJOWWEqdfc&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQLNKlSeNcSVrqzIkJ-5_FQoaCwTfhBQUfOn90r5KTjOi55HQJFWt98eiUFRHIsQzqrbqEc1Pyg02w&oh=00_AQXg52Nc5GUnGICb6DsPmEesuLs1WwKnm8YUq4AF8_vu_w&oe=6B577CA2"",""width"":353}},""url"":""https://www.facebook.com/photo.php?fbid=10214826523158602&set=a.10203971896319715&type=3""}]"
+10235810415662800_10214826542279080,2019-10-27T10:43:22+0000,"O .O 自定義Line Bot(手動建立版)",https://www.facebook.com/10235810415662800/posts/10214826542279080,[]
+10235810415662800_10214834105028144,2019-10-28T09:09:15+0000,"O .O 客製化Line bot簡單架構完成",https://www.facebook.com/10235810415662800/posts/10214834105028144,[]
+10235810415662800_10214834107068195,2019-10-28T09:10:12+0000,"Line Bot入口
+https://github.com/hahaha0417/bot",https://www.facebook.com/10235810415662800/posts/10214834107068195,"[{""media_type"":""photo"",""media"":{""image"":{""height"":360,""src"":""https://scontent.frmq5-1.fna.fbcdn.net/v/t1.6435-9/75298460_10214834105308151_1833505170542034944_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4qhei2OfgTsQ7kNvwEMqQZq&_nc_oc=AdokNiCDPj1WzrNe9I0imzzAfPpHX4C7GCfRzBu2QqIkbGhQR7gAsbr_KLLEQglE8L0&_nc_zt=23&_nc_ht=scontent.frmq5-1.fna&edm=ACwmWnUEAAAA&_nc_gid=g9eK_XsT-arRv5bTIbvhrA&_nc_tpa=Q5bMBQLsUC2s41j-iIQMZjLYqRqgZM1OWEfIB4X_lhcyidSEjSqnR3ofHdseMxQk57WJoWvn2Rh9510Xhg&oh=00_AQW4BoAdQTTcYrvXg-p8CXLCpsSo9dZ_oM_3pT7bS-mJtw&oe=6B57708E"",""width"":360}},""url"":""https://www.facebook.com/photo.php?fbid=10214834105268150&set=a.10203971896319715&type=3""}]"
+10235810415662800_10214848344064111,2019-10-30T06:51:26+0000,"總算有工作了
+O .O 解脫惹~~~休息一下!!!減一下肥~~~",https://www.facebook.com/10235810415662800/posts/10214848344064111,[]
+10235810415662800_10214849928183713,2019-10-30T12:49:34+0000,"說真的...主流是SSD & HD各1",https://www.facebook.com/10235810415662800/posts/10214849928183713,[]
+10235810415662800_10214855099993005,2019-10-31T03:27:45+0000,"現在2T硬碟操不壞
+
+就算壞了...買4TB...你慢慢來...",https://www.facebook.com/10235810415662800/posts/10214855099993005,[]
+10235810415662800_10214855148554219,2019-10-31T03:39:55+0000,為什麼買PC...因為便宜阿...,https://www.facebook.com/10235810415662800/posts/10214855148554219,[]
+10235810415662800_10214856578189959,2019-10-31T09:51:49+0000,"優先權...
+
+PC > 手機 > mini PC > 硬碟外接盒 > notebook > 平板 > NAS > AIO",https://www.facebook.com/10235810415662800/posts/10214856578189959,[]
+10235810415662800_10214856748754223,2019-10-31T10:26:17+0000,"幹你娘 還比例放大咧...
+看來可以慢慢來
+
+反正沒需求...4G繼續用...XD",https://www.facebook.com/10235810415662800/posts/10214856748754223,[]
+10235810415662800_10214857349649245,2019-10-31T12:23:31+0000,"11 line bot 編輯器，autoloader modify
+
+12 公司用小工具
+
+1 obs iform",https://www.facebook.com/10235810415662800/posts/10214857349649245,[]
