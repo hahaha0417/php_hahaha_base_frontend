@@ -3,10 +3,25 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\FbPostController;
 use App\Http\Controllers\AvPapaController;
+use App\Http\Controllers\HahahaSetController;
 
 Route::get('/', function () {
     return view('welcome');
 });
+
+Route::get('/collection-background/{theme}', function (string $theme) {
+    abort_unless(in_array($theme, ['social', 'video', 'jokes', 'social-stick', 'video-stick', 'jokes-stick', 'social-simple', 'video-simple', 'jokes-simple'], true), 404);
+    return response()->file(resource_path('images/collection-backgrounds/'.$theme.'.png'), [
+        'Cache-Control' => 'public, max-age=86400',
+    ]);
+})->name('collection.background');
+
+Route::get('/hahaha_set', [HahahaSetController::class, 'index'])->name('hahaha-set.index');
+Route::post('/hahaha_set', [HahahaSetController::class, 'store'])->name('hahaha-set.store');
+Route::get('/hahaha_set/play', [HahahaSetController::class, 'play'])->name('hahaha-set.play');
+Route::get('/hahaha_set/{id}', [HahahaSetController::class, 'show'])->name('hahaha-set.show');
+Route::put('/hahaha_set/{id}', [HahahaSetController::class, 'update'])->name('hahaha-set.update');
+Route::delete('/hahaha_set/{id}', [HahahaSetController::class, 'destroy'])->name('hahaha-set.destroy');
 
 Route::get('/fb_post', [FbPostController::class, 'index'])->name('fb-post.index');
 Route::post('/fb_post/tags', [FbPostController::class, 'saveTags'])->name('fb-post.tags');

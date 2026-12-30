@@ -1,0 +1,243 @@
+1.
+請先讀取以下專案快取，作為本次工作的背景：
+
+專案 app
+- D:/web/app/hahaha_base_frontend/project/app/.cache/project-analysis.md
+- D:/web/app/hahaha_base_frontend/project/app/.cache/work-target-analysis.md
+- 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app/.cache/page-node-analysis.md
+D:/web/app/hahaha_base_frontend/project/app 對應的網站是 http://127.0.0.1:8090/。
+
+專案 app2
+- D:/web/app/hahaha_base_frontend/project/app2/.cache/project-analysis.md
+- D:/web/app/hahaha_base_frontend/project/app2/.cache/work-target-analysis.md
+- 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app2/.cache/page-node-analysis.md
+D:/web/app/hahaha_base_frontend/project/app2 對應的網站是 http://127.0.0.1:8091/。
+
+請先根據快取定位相關路由、控制器、視圖和測試，再閱讀實際程式碼、完成修改並進行適當驗證。快取可能不是最新狀態，請以目前的程式碼為準。
+
+2.
+http://127.0.0.1:8091/
+新增區塊 hahaha笑話集(http://127.0.0.1:8091/hahaha_set)
+
+3.
+http://127.0.0.1:8091/hahaha_set
+hahaha笑話集
+
+可新增卷
+
+每卷
+可組成多頁並可翻頁的笑話集(翻頁要有翻頁動畫)
+
+4.
+http://127.0.0.1:8091/hahaha_set
+資料存在哪
+
+5.
+[storage/app/private/hahaha-set.json](D:/web/app/hahaha_base_frontend/project/app2/storage/app/private/hahaha-set.json)
+移到
+D:\web\app\hahaha_base_frontend\public\app2\file\hahaha_set\
+每卷一個json檔
+
+6.
+http://127.0.0.1:8091/hahaha_set/play
+播放頁，F12可全螢幕(左右案件切換，滑鼠沒移到下方，操作隱藏)
+
+7.
+http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8
+播放這一卷->改為播放 按鈕
+
+8.
+http://127.0.0.1:8091/hahaha_set
+
+左上角要Logo和
+hahaha笑話集
+
+9.
+http://127.0.0.1:8091/hahaha_set
+
+左上角要Logo和
+hahaha笑話集
+參考這頁
+
+http://127.0.0.1:8091/fb_post
+
+10.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+> 右上角我的收藏移除
+11.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+> 開啟這一卷和撥放要分開
+>
+> 開啟播放頁移除
+12.
+> [http://127.0.0.1:8091/haha](http://127.0.0.1:8091/haha)
+>
+> # hahaha笑話集 右方 回到首頁 按鈕
+13.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+>
+> # hahaha笑話集 右方 回到首頁 按鈕
+14.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+>
+> ## 我的笑話集 可搜尋
+15.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+>
+> ## 我的笑話集 文字移除
+>
+> **搜尋笑話集**  文字放大
+16.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+> 笑話集顯示可1欄、2 欄、4 欄
+17.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+> 全畫面
+18.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+> 開啟這一卷->改為編輯
+> 笑話集可刪除(要跳警告)
+19.
+> [http://127.0.0.1:8091/hahaha_set/bdbb8592-2701-4d69-aa62-98f3db38b887](http://127.0.0.1:8091/hahaha_set/bdbb8592-2701-4d69-aa62-98f3db38b887)
+> 左上角
+>
+> 參考
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+20.
+> [http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 全螢幕，內容要全螢幕
+21.
+> [http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 文字區塊置中
+22.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 儲存這一卷改為儲存
+23.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 編輯這一卷改為展開
+24.
+> [http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 文字區塊文字置左
+25.
+> [http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 文字區塊文字置左
+> 文字區塊置中
+> 盡量讓文字占滿中心
+26.
+> [http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 載入頁面要記住之前頁數
+27.
+> [http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 卷名移除
+28.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+> 顯示欄位置置右
+29.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+> 回到首頁 置右
+30.
+> [http://127.0.0.1:8091/hahaha_set](http://127.0.0.1:8091/hahaha_set)
+> 要有分頁
+> 分頁要 1 ... 1 2 3 4 5 ... 72
+31.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 每個主題都幫我畫一張背景，要可愛風
+32.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 每個主題都幫我畫一張背景，要可愛風 (並符合主題內容)
+33.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 每個主題都幫我畫一張背景，要誇張可愛風 (並符合主題內容)
+34.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 每個主題都幫我畫一張背景，要誇張可愛風 (並符合標題名稱)
+35.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 每個主題都幫我畫一張背景，要誇張可愛風 (火材人，並符合標題名稱)
+36.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 每個主題都幫我畫一張背景，要誇張可愛風 (火材人，簡化圖片內容，但要表達主題，並符合標題名稱)
+37.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 每個主題都幫我畫一張背景，要誇張可愛風 (火材人，簡化圖片內容，但要表達主題，並符合標題名稱，要白綠色和白粉紅色)
+38.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 區塊跟圖片等比例
+39.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 區塊 開啟xxx移除開啟
+40.
+> [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+> 區塊 開啟xxx移除->
+41.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 新增預設換頁動畫(給我15種)
+>
+> 每頁都可修改預設動畫
+42.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 卷名下面新增描述，更新日期
+43.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 內容改用HTML編輯器(圖片影片限用線上的)
+44.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 背景亮黑色，文字預設白色
+> 移除這頁改移除
+45.
+> 圖片和影片可控制大小
+46.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 文字可控制大小
+47.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 內容 可設定全部畫面、左右畫面、三等份畫面、上下畫面、四格畫面
+48.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 線上圖片、線上影片大小畫面直接編輯
+49.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 可切換編輯方式，左邊頁碼切換，目前下拉式頁面
+50.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> **圖片／影片大小**  移除，畫面拉就好，拉時顯示%數
+51.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 編輯方式要可以記憶
+> 頁碼 出現scrollbar要調整
+52.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 編輯方式要可以記憶
+> 頁碼 出現scrollbar要調整(高度固定顯示10頁)
+53.
+> [http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 背景亮黑色，文字預設白素
+54.
+> [http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8](http://127.0.0.1:8091/hahaha_set/play?volume=ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8)
+> 背景亮黑色，文字預設白色
+55.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 文字大小改 下拉式輸入框
+56.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 項目清單、編號清單改下拉式輸入框
+57.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 項目清單、編號清單 大小要跟第一個字一樣，也要可選多種
+>
+> 要可選字型，一樣下拉式輸入框
+58.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1) 字型給我15種
+59.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 項目清單、編號清單 大小要跟第一個字一樣，也要可選多種
+>
+> 要可選字型，一樣下拉式輸入框
+60.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1)
+> 字型三分之二要特殊字型(例如少女體)
+61.
+> [http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1](http://127.0.0.1:8091/hahaha_set/ab4e871c-6ad0-4b3a-a4da-1cd015c30ef8?edit=1) 選擇完字型，選取不要取消
+62.
+> [http://127.0.0.1:8091/hahaha_set/3e780e31-4e7f-42fc-b20f-ccc1a45a9ab2?edit=1](http://127.0.0.1:8091/hahaha_set/3e780e31-4e7f-42fc-b20f-ccc1a45a9ab2?edit=1)
+> 預覽要1920P:1080P
