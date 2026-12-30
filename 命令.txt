@@ -7,6 +7,8 @@ php artisan app:hahaha-cache-node-project-analysis --output-dir=/.cache
 php artisan app:hahaha-cache-work-target-analysis --output-dir=./.cache
 php artisan l_lib:db:hahaha_command_db_table_enum_generate
 
+幫我把所有我下的提示詞列給我
+
 ---------------------------------------------------------------
 請先讀取以下專案快取，作為本次工作的背景：
 

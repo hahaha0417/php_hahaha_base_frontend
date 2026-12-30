@@ -1,0 +1,204 @@
+
+
+
+
+
+
+---------------------------------------------------
+
+---------------------------------------------------
+
+1. 專案背景
+   請先讀取以下專案快取，作為本次工作的背景：
+
+   專案 app
+   - D:/web/app/hahaha_base_frontend/project/app/.cache/project-analysis.md
+   - D:/web/app/hahaha_base_frontend/project/app/.cache/work-target-analysis.md
+   - 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app/.cache/page-node-analysis.md
+   D:/web/app/hahaha_base_frontend/project/app 對應的網站是 http://127.0.0.1:8090/。
+
+   專案 app2
+   - D:/web/app/hahaha_base_frontend/project/app2/.cache/project-analysis.md
+   - D:/web/app/hahaha_base_frontend/project/app2/.cache/work-target-analysis.md
+   - 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app2/.cache/page-node-analysis.md
+   D:/web/app/hahaha_base_frontend/project/app2 對應的網站是 http://127.0.0.1:8091/。
+
+   請先根據快取定位相關路由、控制器、視圖和測試，再閱讀實際程式碼、完成修改並進行適當驗證。快取可能不是最新狀態，請以目前的程式碼為準。
+2. 處理專案 app2
+3. http://127.0.0.1:8091/
+   新增區塊AV陪伴史
+4. http://127.0.0.1:8091/av_papa
+   新增 av陪伴史
+   日曆功能，一樣操作
+   public\app2\file\fb_post
+   public\app2\file\fb-post-tags.json
+
+   參考
+   http://127.0.0.1:8091/fb_post_calender?month=2026-11
+5. http://127.0.0.1:8091/fb_post_calender?month=2026-11
+   http://127.0.0.1:8091/fb_post_calender?month=2026-11
+   這兩頁也要有批次標籤
+6. http://127.0.0.1:8091/fb_post_calender?month=2026-11
+   這兩頁也要有批次標籤
+7. http://127.0.0.1:8091/av_papa
+   是另外controller
+8. http://127.0.0.1:8091/av_papa
+   貼文新增+av，可輸入標題和內容和備註，寫到檔案
+   D:\web\app\hahaha_base_frontend\public\app2\file\av_papa\av_papa.json
+9. 你改錯了，不應該動到這頁 http://127.0.0.1:8091/fb_post_calender
+
+   要改獨立的 http://127.0.0.1:8091/av_papa
+10. http://127.0.0.1:8091/fb_post_calender?month=2026-11
+    Po文為什麼會有重複訊息
+11. http://127.0.0.1:8091/av_papa
+    av陪伴史
+    日曆功能，要顯示貼文和標籤
+
+    參考
+    http://127.0.0.1:8091/fb_post_calender?month=2026-11
+12. 同時顯示 FB 貼文、FB 標籤和 AV陪伴史紀錄
+13. http://127.0.0.1:8091/av_papa?month=2026-11
+    +AV 跳彈窗新增
+    po文有編輯(跳彈窗修改)和刪除按鈕
+14. http://127.0.0.1:8091/av_papa?month=2026-11
+    要可搜尋
+    fb 貼文和標籤
+    av 貼文和標籤
+15. http://127.0.0.1:8091/av_papa?month=2026-11
+    av的標籤同fb一樣分開存
+16. http://127.0.0.1:8091/av_papa
+    av陪伴史的標籤
+    要在這
+    D:\web\app\hahaha_base_frontend\public\app2\file
+17. vscode沒看到
+18. http://127.0.0.1:8091/fb_post
+    fb標籤改分月存
+    ex.
+    [
+    "test" => [
+        "2026-11" => [],
+        "2026-12" => [],
+
+    ]
+    ]
+19. http://127.0.0.1:8091/fb_post
+    fb標籤改分月存
+    ex.
+    [
+    "test" => [
+        "2026-11" => [],
+        "2026-12" => [],
+
+    ]
+    ]
+    tag
+    分檔案存(依月)，存在
+    D:\web\app\hahaha_base_frontend\public\app2\file\fb_post_tag
+20. D:\web\app\hahaha_base_frontend\public\app2\file\fb-post-tags.json
+    沒用到的話幫我刪除
+21. http://127.0.0.1:8091/av_papa
+    av_papa標籤改分檔案分月存
+
+    ex.
+    [
+    "test" => [
+        "2026-11" => [],
+        "2026-12" => [],
+
+    ]
+    ]
+22. D:\web\app\hahaha_base_frontend\public\app2\file\av-papa-tags.json
+    沒用到的話幫我刪除
+23. http://127.0.0.1:8091/av_papa?month=2026-11
+    區塊改可快速搜尋(局部)
+24. 在每個日期區塊內各自搜尋該日的貼文和標籤
+25. http://127.0.0.1:8091/av_papa?month=2026-11
+    區塊改可快速搜尋(局部)(搜尋框左邊要可以選擇篩選全部或貼文或標籤)
+26. http://127.0.0.1:8091/av_papa?month=2026-11
+    新增下拉式選單，可設定顯示方式
+    全部顯示、各顯示一個(可展開)、
+27. http://127.0.0.1:8091/av_papa?month=2026-11
+    新增下拉式選單，可設定顯示方式
+    全部顯示、各顯示一個(可展開)、fb_post和av_papa各顯示一個(可展開)、顯示fb_post、顯示av_papa、
+28. http://127.0.0.1:8091/av_papa?month=2026-11
+    有局部搜尋的要high light
+29. http://127.0.0.1:8091/av_papa?month=2026-11&source=all&search_type=tag&q=
+    顯示完整內容區塊要high light
+30. http://127.0.0.1:8091/av_papa?month=2026-11&source=all&search_type=tag&q=dd&show_all=1
+    局部區塊，批次加標籤，批次刪除標籤
+31. http://127.0.0.1:8091/av_papa?month=2026-11
+    av_papa_tag要可以多個
+32. http://127.0.0.1:8091/av_papa?month=2026-11&source=all&search_type=tag&q=dd&show_all=1
+    搜尋標籤都要可以多標籤
+33. 要可選，預設or
+34. http://127.0.0.1:8091/av_papa?month=2026-11&source=all&search_type=tag&tag_logic=and&q=dd%2C%E6%98%8E%E9%87%8C&show_all=1
+    所有標籤(and)沒用
+35. http://127.0.0.1:8091/fb_post_calender
+    搜尋標籤都要可以多標籤
+    and、or、都要，預設or
+
+    參考
+    http://127.0.0.1:8091/av_papa
+36. http://127.0.0.1:8091/fb_post
+    搜尋標籤都要可以多標籤
+    and、or、都要，預設or
+
+    參考
+    http://127.0.0.1:8091/av_papa
+37. http://127.0.0.1:8091/fb_post_search
+    搜尋標籤都要可以多標籤
+    and、or、都要，預設or
+
+    參考
+    http://127.0.0.1:8091/av_papa
+38. http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/fb_post
+    http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/av_papa
+    只有選標籤 才要顯示 標籤搜尋條件
+39. http://127.0.0.1:8091/
+    http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/fb_post
+    http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/av_papa
+    每頁都幫我加icon
+    iTW_icon.png
+40. http://127.0.0.1:8091/
+    http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/fb_post
+    http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/av_papa
+    每頁都幫我加icon
+    D:\web\app\hahaha_base_frontend\public\app2\iTW_icon.png
+41. http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/fb_post
+    http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/av_papa
+    查看這個月下面，返回首頁
+42. http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/fb_post
+    http://127.0.0.1:8091/fb_post_search
+    點 FB 幹話集
+    到 http://127.0.0.1:8091/fb_post
+43. http://127.0.0.1:8091/av_papa
+    點 AV陪伴史
+    到 http://127.0.0.1:8091/av_papa
+44. http://127.0.0.1:8091/av_papa
+    點 AV陪伴史(包括圖示)
+    到 http://127.0.0.1:8091/av_papa
+45. http://127.0.0.1:8091/fb_post_search
+    http://127.0.0.1:8091/fb_post
+    http://127.0.0.1:8091/fb_post_search
+    點 FB 幹話集(包括圖示)
+    到 http://127.0.0.1:8091/fb_post
+46. 幫我把所有我下的提示詞列給我
+
+---------------------------------------------------
+
+---------------------------------------------------
+
+---------------------------------------------------
+
+---------------------------------------------------
+
+---------------------------------------------------

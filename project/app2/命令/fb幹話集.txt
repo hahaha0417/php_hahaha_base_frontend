@@ -1,93 +1,99 @@
-http://127.0.0.1:8091/fb_post
-新增fb幹話集
-載入 public\app2\file\fb_post裡面csv檔案
-做一個fb post瀏覽器(base 月)
-
----------------------------------------------------
-
-http://127.0.0.1:8091/fb_post 亮黑色風格
-
-http://127.0.0.1:8091/fb_post?month=2014-09
-瀏覽封存照日期排
-
-http://127.0.0.1:8091/fb_post?month=2014-09
-日期大在前面
-
-http://127.0.0.1:8091/fb_post?month=2017-05
-要可切換一行4個
-
-http://127.0.0.1:8091/fb_post_calender?month=2017-05
-日期時間軸展示當月fb post
-
-http://127.0.0.1:8091/fb_post_calender?month=2017-05
-我要日曆樣式
-
-http://127.0.0.1:8091/fb_post_calender?month=2017-04
-要全畫面
-
-http://127.0.0.1:8091/fb_post?month=2024-06
-右上角可以打tag
-tag存在json另外檔案(可多個tag)
-
-http://127.0.0.1:8091/fb_post_calender?month=2024-06
-右上角可以打tag
-tag存在json另外檔案(可多個tag)
-
-http://127.0.0.1:8091/fb_post_calender?month=2024-06 
-點標籤 對話框點其他地方要消失
-
-http://127.0.0.1:8091/fb_post?month=2024-06
-標籤要有x可以刪除
-
-http://127.0.0.1:8091/fb_post?month=2024-06
-搜尋要可以選搜尋項目：標籤，貼文
-搜尋到的區塊high light
-
-http://127.0.0.1:8091/fb_post?month=2024-06
-搜尋要可以選搜尋項目：標籤，貼文
-搜尋到的區塊high light ，沒篩選到的，可選擇要不要顯示
-
-http://127.0.0.1:8091/fb_post_search
-貼文搜尋
-可搜尋所有貼文
-篩選 貼文、標籤、日期
-
-http://127.0.0.1:8091/fb_post_search?search_type=tag&q=test&date_from=&date_to=
-可 單欄 2欄 4欄
-
-http://127.0.0.1:8091/fb_post?month=2026-11
-一行4個 改成4欄
-
-http://127.0.0.1:8091/fb_post_calender?month=2026-11
-← 返回貼文列表 搜尋所有貼文 →
-都改成按鈕
-所有按鈕都改成灰色
-
-http://127.0.0.1:8091/
-幫我做個區塊
-指向
-http://127.0.0.1:8091/fb_post
-並說明功能
-
-http://127.0.0.1:8091/fb_post
-分頁要 1   ...    1 2 3 4 5   ...   72
-
-D:\web\app\hahaha_base_frontend\public\app2\file\fb-post-tags.json
-改成以標籤當key
-
-http://127.0.0.1:8091/fb_post_search
-新增 全部貼標
-
-http://127.0.0.1:8091/fb_post_search
-新增 全部刪除貼標
-
-http://127.0.0.1:8091/fb_post
-也要批次標籤
-
-參考
-http://127.0.0.1:8091/fb_post_search
-
-
+1. 請先讀取以下專案快取，作為本次工作的背景：
+   專案 app：
+   - D:/web/app/hahaha_base_frontend/project/app/.cache/project-analysis.md
+   - D:/web/app/hahaha_base_frontend/project/app/.cache/work-target-analysis.md
+   - 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app/.cache/page-node-analysis.md
+   專案 app 對應網站：http://127.0.0.1:8090/
+   專案 app2：
+   - D:/web/app/hahaha_base_frontend/project/app2/.cache/project-analysis.md
+   - D:/web/app/hahaha_base_frontend/project/app2/.cache/work-target-analysis.md
+   - 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app2/.cache/page-node-analysis.md
+   專案 app2 對應網站：http://127.0.0.1:8091/
+   請先根據快取定位相關路由、控制器、視圖和測試，再閱讀實際程式碼、完成修改並進行適當驗證。快取可能不是最新狀態，請以目前的程式碼為準。
+2. 修改專案 app2
+3. http://127.0.0.1:8091/fb_post
+   新增 fb 幹話集，載入 public\app2\file\fb_post 裡面 JSON 檔案，做一個 FB post 瀏覽器。
+4. http://127.0.0.1:8091/fb_post
+   新增 fb 幹話集，載入 public\app2\file\fb_post 裡面 CSV 檔案，做一個 FB post 瀏覽器（base 月）。
+5. http://127.0.0.1:8091/fb_post
+   亮黑色風格。
+6. http://127.0.0.1:8091/fb_post?month=2014-09
+   瀏覽封存照日期排。
+7. http://127.0.0.1:8091/fb_post?month=2014-09
+8. http://127.0.0.1:8091/fb_post?month=2014-09
+   日期大在前面。
+9. http://127.0.0.1:8091/fb_post?month=2017-05
+   要可切換一行 4 個。
+10. http://127.0.0.1:8091/fb_post_calender?month=2017-05
+    日期時間軸展示當月 FB post。
+11. http://127.0.0.1:8091/fb_post_calender?month=2017-05
+    我要日曆樣式。
+12. http://127.0.0.1:8091/fb_post_calender?month=2017-04
+    要全畫面。
+13. http://127.0.0.1:8091/fb_post?month=2017-04
+    要全畫面。
+14. http://127.0.0.1:8091/fb_post?month=2024-06
+    右上角可以打 tag，tag 存在 JSON 另外檔案，可多個 tag。
+15. http://127.0.0.1:8091/fb_post_calender?month=2024-06
+    右上角可以打 tag，tag 存在 JSON 另外檔案，可多個 tag。
+16. http://127.0.0.1:8091/fb_post_calender?month=2024-06
+    點標籤，對話框點其他地方要消失。
+17. http://127.0.0.1:8091/fb_post?month=2024-06
+    點標籤，對話框點其他地方要消失。
+18. http://127.0.0.1:8091/fb_post?month=2024-06
+    標籤要有 x 可以刪除。
+19. http://127.0.0.1:8091/fb_post_calender?month=2024-06
+    標籤要有 x 可以刪除。
+20. http://127.0.0.1:8091/fb_post?month=2024-06
+    搜尋要可以選搜尋項目：標籤、貼文；搜尋到的區塊 highlight。
+21. http://127.0.0.1:8091/fb_post_calender?month=2024-06
+    搜尋要可以選搜尋項目：標籤、貼文；搜尋到的區塊 highlight。
+22. http://127.0.0.1:8091/fb_post_calender?month=2024-06
+    搜尋要可以選搜尋項目：標籤、貼文；搜尋到的區塊 highlight，沒篩選到的可選擇要不要顯示。
+23. http://127.0.0.1:8091/fb_post_search
+    貼文搜尋，可搜尋所有貼文，篩選貼文、標籤、日期。
+24. http://127.0.0.1:8091/fb_post_search?search_type=tag&q=test&date_from=&date_to=
+    可單欄、2 欄、4 欄。
+25. http://127.0.0.1:8091/fb_post?month=2026-11
+    可單欄、2 欄、4 欄。
+26. http://127.0.0.1:8091/fb_post?month=2026-11
+    一行 4 個改成 4 欄。
+27. http://127.0.0.1:8091/fb_post?month=2026-11
+    「切換貼文日曆」和「搜尋所有貼文」換成按鈕。
+28. http://127.0.0.1:8091/fb_post?month=2026-11
+    藍色按鈕都改成亮綠色。
+29. http://127.0.0.1:8091/fb_post?month=2026-11
+    按鈕都改成灰色。
+30. http://127.0.0.1:8091/fb_post_calender?month=2026-11
+    「返回貼文列表」和「搜尋所有貼文」都改成按鈕；所有按鈕都改成灰色。
+31. http://127.0.0.1:8091/fb_post_search
+    「返回貼文列表」改成按鈕；所有按鈕都改成灰色。
+32. http://127.0.0.1:8091/
+    幫我做個區塊，指向 http://127.0.0.1:8091/fb_post，並說明功能。
+33. http://127.0.0.1:8091/
+    Laravel 相關東西幫我清掉。
+34. http://127.0.0.1:8091/fb_post_search?page=2
+    分頁要 1 ... 1 2 3 4 5 ... 72。
+35. http://127.0.0.1:8091/fb_post
+    分頁要 1 ... 1 2 3 4 5 ... 72。
+36. 標籤存在哪個檔案？
+37. 路徑在哪？
+38. 改存到這：
+    D:\web\app\hahaha_base_frontend\public\app2/file/fb-post-tags.json
+39. D:\web\app\hahaha_base_frontend\public\app2\file\fb-post-tags.json
+    改成以標籤當 key。
+40. http://127.0.0.1:8091/fb_post_search
+    也要可以新增標籤。
+41. http://127.0.0.1:8091/fb_post_search
+    新增全部貼標。
+42. 兩顆按鈕，都要。
+43. http://127.0.0.1:8091/fb_post_search
+    新增全部刪除貼標。
+44. http://127.0.0.1:8091/fb_post_search
+    按鈕移到下一行。
+45. http://127.0.0.1:8091/fb_post
+    也要批次標籤，參考 http://127.0.0.1:8091/fb_post_search。
+46. 幫我把所有我下的提示詞列給我。
 
 ---------------------------------------------------
 
