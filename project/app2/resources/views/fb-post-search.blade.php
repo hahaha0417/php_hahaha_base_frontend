@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>搜尋所有貼文 · FB 幹話集</title>
+    <link rel="icon" type="image/png" href="{{ asset('iTW_icon.png') }}">
     <style>
         :root{color-scheme:dark;--muted:#a2a9b7;--accent:#a8bfff;--border:#363b46}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#313947,#15181e 40%,#0c0d10 80%) fixed;color:#f2f4f9;font-family:system-ui,-apple-system,"Microsoft JhengHei",sans-serif}a{color:var(--accent);text-decoration:none}.top{background:linear-gradient(#292d35,#171a20);border-bottom:1px solid var(--border);padding:18px 24px;font-weight:750;display:flex;align-items:center;gap:12px;color:#f2f4f9}.logo{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:linear-gradient(145deg,#86aaff,#355bd0);font-size:22px}.shell{max-width:1200px;margin:auto;padding:40px 24px 70px}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.14em}h1{font-size:34px;margin:10px 0}.intro,.count{color:var(--muted);line-height:1.6}.filters,.post,.empty{border:1px solid var(--border);border-radius:16px;background:linear-gradient(150deg,#282c34,#1a1d23 45%,#15171c);box-shadow:inset 0 1px #ffffff12,0 12px 30px #0004}.filters{display:grid;grid-template-columns:130px minmax(180px,2fr) repeat(2,minmax(140px,1fr)) auto;gap:12px;align-items:end;padding:20px;margin:28px 0}label{display:block;font-size:12px;color:var(--muted);font-weight:700}input,select{display:block;width:100%;margin-top:8px;padding:11px;border:1px solid #454b57;border-radius:9px;background:#12151a;color:#f2f4f9;font:inherit}button{padding:11px 20px;border:0;border-radius:9px;background:linear-gradient(#7194ed,#4369c9);color:#fff;font:inherit;font-weight:700;cursor:pointer}.error{color:#ffb4b4}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.post{padding:22px;min-width:0}.date{color:#a8bfff;font-size:13px;font-weight:700}.text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;margin:14px 0}.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{border:1px solid #445b91;background:#253658;color:#bdd0ff;border-radius:99px;padding:3px 9px;font-size:12px}.highlight{background:#f3cc58;color:#1b1b18;border-radius:3px}.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:13px;font-weight:700}.media{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:12px}.media img{width:100%;max-height:300px;object-fit:contain;background:#101216;border-radius:10px}.empty{grid-column:1/-1;padding:50px;text-align:center;color:var(--muted)}.pagination{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:24px;color:var(--muted);font-size:14px}.pagination a{padding:9px 12px;border:1px solid var(--border);border-radius:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #a9bfff;outline-offset:2px}@media(max-width:900px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters button{grid-column:1/-1}}@media(max-width:600px){.shell{padding:28px 16px}.results{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.filters button{grid-column:auto}}
         .view-controls{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-bottom:16px;color:var(--muted);font-size:13px}.view-controls button{padding:7px 12px;border:1px solid var(--border);background:#242831;color:#c0c7d3;font-size:13px}.view-controls button[aria-pressed="true"]{background:#3d5da8;border-color:#7798eb;color:#fff}.results.cols-1{grid-template-columns:1fr}.results.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.results.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:900px){.results.cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.results.cols-2,.results.cols-4{grid-template-columns:1fr}}
@@ -11,15 +12,20 @@
         .post-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.tag-editor{position:relative}.tag-editor summary{list-style:none;cursor:pointer;padding:6px 9px;border:1px solid #777d87;border-radius:8px;background:linear-gradient(#626770,#42464d);color:#fff;font-size:12px;white-space:nowrap}.tag-editor summary::-webkit-details-marker{display:none}.tag-form{position:absolute;z-index:2;right:0;top:34px;width:min(280px,80vw);padding:14px;border:1px solid #495269;border-radius:10px;background:#242933;box-shadow:0 12px 24px #000a}.tag-form input{font-size:13px}.tag-form button{margin-top:8px;padding:7px 13px;font-size:12px}.tag-status,.tag-error{display:block;margin-top:6px;font-size:12px;color:#c8d5fb}.tag-error{color:#ffadad}.tag-error:empty{display:none}.tag{display:inline-flex;align-items:center;gap:5px}.tag-remove{padding:0 2px;border:0;background:none;box-shadow:none;color:#c4d3fa;font-size:15px;line-height:1;cursor:pointer}.tag-remove:hover{background:none;color:#fff}.tag-remove:disabled{opacity:.5;cursor:wait}
         .bulk-tags{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:16px 20px;margin:0 0 18px;border:1px solid var(--border);border-radius:12px;background:#20242c}.bulk-tags label{flex:1;min-width:200px}.bulk-tags button{padding:10px 14px}.bulk-status{width:100%;color:#c8d5fb;font-size:13px}.bulk-status:empty{display:none}
         .bulk-tags label{flex:0 0 100%}
+        @media(min-width:901px){.filters{grid-template-columns:130px 175px minmax(180px,2fr) repeat(2,minmax(140px,1fr)) auto}}
+        .tag-logic-control[hidden]{display:none!important}@media(min-width:901px){.filters:not(:has(.tag-logic-control:not([hidden]))){grid-template-columns:130px minmax(180px,2fr) repeat(2,minmax(140px,1fr)) auto}}
+        .top .brand-link{display:inline-flex;align-items:center;gap:12px;color:inherit}
     </style>
 </head>
 <body>
-<header class="top"><span class="logo">f</span> FB 幹話集</header>
+<header class="top"><a class="brand-link" href="{{ route('fb-post.index') }}"><span class="logo" aria-hidden="true">f</span><span>FB 幹話集</span></a></header>
 <main class="shell">
-    <div class="eyebrow">SEARCH THE ARCHIVE</div><h1>搜尋所有貼文</h1><p class="intro">跨月份搜尋貼文內容或標籤，也可以指定日期範圍。</p><a class="back-button" href="{{ route('fb-post.index') }}">← 返回貼文列表</a>
+    <div class="eyebrow">SEARCH THE ARCHIVE</div><h1>搜尋所有貼文</h1><p class="intro">跨月份搜尋貼文內容或標籤，也可以指定日期範圍。</p><a class="back-button" href="{{ url('/') }}">← 返回首頁</a> <a class="back-button" href="{{ route('fb-post.index') }}">← 返回貼文列表</a>
     <form class="filters" method="get" action="{{ route('fb-post.search') }}" role="search">
+        <input type="hidden" name="tag_multi" value="1">
         <label>搜尋項目<select name="search_type"><option value="post" @selected($searchType === 'post')>貼文</option><option value="tag" @selected($searchType === 'tag')>標籤</option></select></label>
-        <label>關鍵字<input type="search" name="q" value="{{ $query }}" placeholder="輸入關鍵字"></label>
+        <label class="tag-logic-control" @if($searchType !== 'tag') hidden @endif>標籤搜尋條件<select name="tag_logic"><option value="or" @selected($tagLogic === 'or')>任一標籤（OR）</option><option value="and" @selected($tagLogic === 'and')>所有標籤（AND）</option></select></label>
+        <label>關鍵字<input type="search" name="q" value="{{ $query }}" placeholder="標籤可用逗號分隔"></label>
         <label>開始日期<input type="date" name="date_from" value="{{ $from }}"></label>
         <label>結束日期<input type="date" name="date_to" value="{{ $to }}"></label>
         <button type="submit">搜尋</button>
@@ -37,14 +43,17 @@
     </form>
     <div class="view-controls" role="group" aria-label="搜尋結果版面"><span>顯示方式</span><button type="button" data-columns="1" aria-pressed="false">單欄</button><button type="button" data-columns="2" aria-pressed="true">兩欄</button><button type="button" data-columns="4" aria-pressed="false">四欄</button></div>
     @php
-        $highlight = function (string $text, bool $enabled) use ($query) {
+        $highlight = function (string $text, bool $enabled) use ($query, $searchType) {
             if (! $enabled || $query === '') return e($text);
-            $result = ''; $offset = 0; $length = mb_strlen($query);
-            while (($position = mb_stripos($text, $query, $offset)) !== false) {
-                $result .= e(mb_substr($text, $offset, $position - $offset)).'<mark class="highlight">'.e(mb_substr($text, $position, $length)).'</mark>';
-                $offset = $position + $length;
+            $terms = $searchType === 'tag' ? array_values(array_filter(array_map('trim', preg_split('/[,，]+/u', $query)), fn ($term) => $term !== '')) : [$query];
+            if (! $terms) return e($text);
+            usort($terms, fn ($a, $b) => mb_strlen($b) <=> mb_strlen($a));
+            $pattern = '/('.implode('|', array_map(fn ($term) => preg_quote($term, '/'), $terms)).')/iu';
+            $result = '';
+            foreach (preg_split($pattern, $text, -1, PREG_SPLIT_DELIM_CAPTURE) as $index => $part) {
+                $result .= $index % 2 ? '<mark class="highlight">'.e($part).'</mark>' : e($part);
             }
-            return $result.e(mb_substr($text, $offset));
+            return $result;
         };
     @endphp
     <div class="results cols-2" id="search-results">
@@ -90,6 +99,12 @@
 </main>
 <script>
     (() => {
+        const searchForm = document.querySelector('.filters');
+        const searchType = searchForm.elements.search_type;
+        const tagLogic = searchForm.querySelector('.tag-logic-control');
+        const syncTagLogic = () => { tagLogic.hidden = searchType.value !== 'tag'; };
+        searchType.addEventListener('change', syncTagLogic);
+        syncTagLogic();
         const results = document.getElementById('search-results');
         const buttons = document.querySelectorAll('[data-columns]');
         function setColumns(columns) {
@@ -150,7 +165,7 @@
             buttons.forEach(button => button.disabled = true);
             status.textContent = '儲存中…';
             try {
-                const url = new URL(bulk.action, location.href); url.search = location.search;
+                const url = new URL(bulk.action, location.href); url.search = location.search; url.searchParams.set('tag_multi', '1');
                 const response = await fetch(url, {method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-CSRF-TOKEN': bulk.elements._token.value}, body: JSON.stringify({scope, operation, tags})});
                 if (!response.ok) throw new Error('save failed');
                 const result = await response.json();

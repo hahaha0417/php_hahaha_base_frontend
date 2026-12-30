@@ -18,12 +18,12 @@
         </details>
     @endif
     <details class="calendar-post-content" @if($query !== '' && $searchType === 'post' && $post['matches']) open @endif>
-    <summary><span class="time">{{ strlen($post['date']) >= 16 ? substr($post['date'], 11, 5) : '時間不詳' }}</span> {!! $highlight($preview !== '' ? \Illuminate\Support\Str::limit($preview, 30) : (count($images) ? '圖片貼文' : '貼文'), $searchType === 'post') !!}</summary>
+    <summary><span class="time">{{ strlen($post['date']) >= 16 ? substr($post['date'], 11, 5) : '時間不詳' }}</span> <span class="post-preview">{!! $highlight($preview !== '' ? \Illuminate\Support\Str::limit($preview, 30) : (count($images) ? '圖片貼文' : '貼文'), $searchType === 'post' && $post['matches']) !!}</span></summary>
     <div class="post-body">
-        @if($post['text'] !== '')<div class="text">{!! $highlight($post['text'], $searchType === 'post') !!}</div>@endif
+        @if($post['text'] !== '')<div class="text">{!! $highlight($post['text'], $searchType === 'post' && $post['matches']) !!}</div>@endif
         @if(count($images))<div class="media">@foreach($images as $src)<img src="{{ $src }}" alt="貼文圖片" loading="lazy" referrerpolicy="no-referrer">@endforeach</div>@endif
         @if($post['url'])<a class="link" href="{{ $post['url'] }}" target="_blank" rel="noopener noreferrer">查看 Facebook 原文 ↗</a>@endif
     </div>
     </details>
-    <div class="calendar-tag-list">@foreach(($tags[$post['id']] ?? []) as $tag)<span class="tag-chip"><span class="tag-name">{!! $highlight($tag, $searchType === 'tag') !!}</span><button type="button" class="tag-remove" aria-label="刪除標籤 {{ $tag }}">×</button></span>@endforeach</div><div class="tag-error" role="status"></div>
+    <div class="calendar-tag-list">@foreach(($tags[$post['id']] ?? []) as $tag)<span class="tag-chip"><span class="tag-name">{!! $highlight($tag, $searchType === 'tag' && $post['matches']) !!}</span><button type="button" class="tag-remove" aria-label="刪除標籤 {{ $tag }}">×</button></span>@endforeach</div><div class="tag-error" role="status"></div>
 </article>
