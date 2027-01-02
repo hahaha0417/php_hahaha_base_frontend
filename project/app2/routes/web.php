@@ -4,10 +4,15 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\FbPostController;
 use App\Http\Controllers\AvPapaController;
 use App\Http\Controllers\HahahaSetController;
+use App\Http\Controllers\MenuBaseController;
 
 Route::get('/', function () {
     return view('welcome');
 });
+
+Route::get('/memu/base', [MenuBaseController::class, 'index'])->name('memu.base');
+Route::get('/memu/base/setting', [MenuBaseController::class, 'setting'])->name('memu.setting');
+Route::post('/memu/base/setting', [MenuBaseController::class, 'save'])->name('memu.save');
 
 Route::get('/collection-background/{theme}', function (string $theme) {
     abort_unless(in_array($theme, ['social', 'video', 'jokes', 'social-stick', 'video-stick', 'jokes-stick', 'social-simple', 'video-simple', 'jokes-simple'], true), 404);

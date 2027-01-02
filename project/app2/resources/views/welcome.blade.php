@@ -19,6 +19,16 @@
     <div class="eyebrow">MY COLLECTION</div>
     <h1>我的收藏</h1>
     <p class="intro">收藏那些值得回頭翻閱的片刻。</p>
+    <section class="card" aria-labelledby="menu-base-title">
+        <h2 id="menu-base-title">懸浮選單</h2>
+        <p>開啟適合 OBS 瀏覽器來源使用的透明懸浮選單。</p>
+        <a class="button" href="{{ route('memu.base') }}">開啟懸浮選單</a>
+    </section>
+    <section class="card" aria-labelledby="menu-setting-title">
+        <h2 id="menu-setting-title">懸浮選單設定</h2>
+        <p>設定選單高度、項目間距與選單內容。</p>
+        <a class="button" href="{{ route('memu.setting') }}">開啟選單設定</a>
+    </section>
     <section class="card" aria-labelledby="fb-archive-title" style="background-image:url('{{ route('collection.background', 'social-simple') }}')">
         <h2 id="fb-archive-title">FB 幹話集</h2>
         <p>瀏覽依月份整理的 Facebook 貼文，以日曆回顧每天的紀錄、新增標籤，或跨月份搜尋貼文、標籤和日期。</p>

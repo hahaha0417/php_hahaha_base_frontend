@@ -1,0 +1,78 @@
+1. 請先讀取以下專案快取，作為本次工作的背景：
+   專案 app
+   - D:/web/app/hahaha_base_frontend/project/app/.cache/project-analysis.md
+   - D:/web/app/hahaha_base_frontend/project/app/.cache/work-target-analysis.md
+   - 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app/.cache/page-node-analysis.md
+   D:/web/app/hahaha_base_frontend/project/app 對應的網站是 http://127.0.0.1:8090/。
+   專案 app2
+   - D:/web/app/hahaha_base_frontend/project/app2/.cache/project-analysis.md
+   - D:/web/app/hahaha_base_frontend/project/app2/.cache/work-target-analysis.md
+   - 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app2/.cache/page-node-analysis.md
+   D:/web/app/hahaha_base_frontend/project/app2 對應的網站是 http://127.0.0.1:8091/。
+   請先根據快取定位相關路由、控制器、視圖和測試，再閱讀實際程式碼、完成修改並進行適當驗證。快取可能不是最新狀態，請以目前的程式碼為準。
+2. 本專案是app2
+3. http://127.0.0.1:8091/memu/base
+   panel 參數設定高度，寬度600
+   製作背景透明的懸空的三層menu(可客製化填menu設定的多層array)，
+4. http://127.0.0.1:8091/memu/base/setting
+   設定頁移到這裡
+5. panel 靠左 高1080P
+6. 標題和說明移除 我要放到obs瀏覽器
+7. 選單背景也透明
+   勝選單背景不要透明
+8. 選單背景也透明
+   選單背景不要透明
+9. 選單背景也透明
+   選單背景項目不要透明
+10. http://127.0.0.1:8091/memu/base
+    選單背景項目亮黑色風，要有科技感
+11. http://127.0.0.1:8091/memu/base
+    選單背景項目 固定寬(三層都是)
+12. http://127.0.0.1:8091/memu/base
+    選單背景項目 固定寬(三層都是) 光暈白綠色
+13. http://127.0.0.1:8091/memu/base
+    點擊選單背景項目要有動畫，收合也要
+14. http://127.0.0.1:8091/memu/base
+    點選單其他項目 收回一層
+15. http://127.0.0.1:8091/memu/base
+    點背景 收回一層
+16. http://127.0.0.1:8091/memu/base
+    選單背景項目間隔寬一點(http://127.0.0.1:8091/memu/base/setting)要可以設定
+17. http://127.0.0.1:8091/memu/base
+    點連結要寬一點
+18. http://127.0.0.1:8091/memu/base
+    點擊超連結要另開往頁
+19. obs 瀏覽器 另開頁面怎麼看到
+20. http://127.0.0.1:8091/memu/base
+    點擊按鈕 連結用iframe顯示，右上角有X 可以關閉iframe
+21. http://127.0.0.1:8091/memu/base
+    點擊按鈕 連結用iframe顯示，右上角有X 可以關閉iframe
+    iframe背景也是透明
+22. http://127.0.0.1:8091/memu/base
+    點擊按鈕 連結用iframe顯示，右上角有X 可以關閉iframe
+    iframe背景也是透明
+    iframe 1920*1080
+23. http://127.0.0.1:8091/memu/base
+    頁面背景scrollbar隱藏(最外層)
+24. http://127.0.0.1:8091/memu/base/setting
+    套用設定要存json檔(public/app2/file/menu/base/menu,json)
+25. http://127.0.0.1:8091
+    顯示下面兩個連結區塊
+    http://127.0.0.1:8091/memu/base
+    http://127.0.0.1:8091/memu/base/setting
+26. http://127.0.0.1:8091/memu/base/setting
+    選單項目樣式給我15種不同樣式
+27. http://127.0.0.1:8091/memu/base/setting
+    選單項目樣式給我15種不同樣式和15種不同照型(ex.聖誕節)
+28. http://127.0.0.1:8091/memu/base/setting
+    選單項目樣式給我15種不同樣式和15種不同照型(ex.聖誕節)，15種過場動畫
+29. http://127.0.0.1:8091/memu/base/setting
+    panel不要顯示scrollbar
+30. http://127.0.0.1:8091/memu/base
+    點擊按鈕panel不要顯示scrollbar
+31. http://127.0.0.1:8091/memu/base/setting
+    panel可顯示scrollbar
+32. http://127.0.0.1:8091/memu/base/setting
+    下拉式選單在obs瀏覽器沒辦法下拉
+33. http://127.0.0.1:8091/memu/base/setting
+    點擊按鈕panel不要顯示scrollbar
