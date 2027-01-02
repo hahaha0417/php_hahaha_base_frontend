@@ -11,6 +11,7 @@
         .card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(17,20,29,.96) 0%,rgba(17,20,29,.88) 37%,rgba(17,20,29,.15) 100%)}
         .card h2,.card p{max-width:340px;text-shadow:0 1px 4px #000}.card h2{color:#fff}.card p{color:#edf0f6}
         @media(max-width:600px){.card::before{background:linear-gradient(90deg,rgba(17,20,29,.96),rgba(17,20,29,.78) 58%,rgba(17,20,29,.22))}.card p{max-width:80%}}
+        .shell{max-width:none}.group{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:32px;padding:24px;border:1px solid #465163;border-radius:20px;background:#20263099}.group h2{grid-column:1/-1;margin:0;color:#e9efff;font-size:20px}.group .card{width:100%;max-width:none;margin:0}.group .card h3{margin:0 0 10px;font-size:23px;color:#fff;text-shadow:0 1px 4px #000}@media(max-width:600px){.group{padding:16px}}
     </style>
 </head>
 <body>
@@ -19,30 +20,36 @@
     <div class="eyebrow">MY COLLECTION</div>
     <h1>我的收藏</h1>
     <p class="intro">收藏那些值得回頭翻閱的片刻。</p>
-    <section class="card" aria-labelledby="menu-base-title">
-        <h2 id="menu-base-title">懸浮選單</h2>
+    <section class="group" aria-labelledby="menu-group-title">
+      <h2 id="menu-group-title">懸浮選單</h2>
+      <section class="card" aria-labelledby="menu-base-title">
+        <h3 id="menu-base-title">懸浮選單</h3>
         <p>開啟適合 OBS 瀏覽器來源使用的透明懸浮選單。</p>
         <a class="button" href="{{ route('memu.base') }}">開啟懸浮選單</a>
-    </section>
-    <section class="card" aria-labelledby="menu-setting-title">
-        <h2 id="menu-setting-title">懸浮選單設定</h2>
+      </section>
+      <section class="card" aria-labelledby="menu-setting-title">
+        <h3 id="menu-setting-title">懸浮選單設定</h3>
         <p>設定選單高度、項目間距與選單內容。</p>
         <a class="button" href="{{ route('memu.setting') }}">開啟選單設定</a>
+      </section>
     </section>
-    <section class="card" aria-labelledby="fb-archive-title" style="background-image:url('{{ route('collection.background', 'social-simple') }}')">
-        <h2 id="fb-archive-title">FB 幹話集</h2>
+    <section class="group" aria-labelledby="collection-title">
+      <h2 id="collection-title">收藏集</h2>
+      <section class="card" aria-labelledby="fb-archive-title" style="background-image:url('{{ route('collection.background', 'social-simple') }}')">
+        <h3 id="fb-archive-title">FB 幹話集</h3>
         <p>瀏覽依月份整理的 Facebook 貼文，以日曆回顧每天的紀錄、新增標籤，或跨月份搜尋貼文、標籤和日期。</p>
         <a class="button" href="{{ route('fb-post.index') }}">FB 幹話集</a>
-    </section>
-    <section class="card" aria-labelledby="av-history-title" style="background-image:url('{{ route('collection.background', 'video-simple') }}')">
-        <h2 id="av-history-title">AV陪伴史</h2>
+      </section>
+      <section class="card" aria-labelledby="av-history-title" style="background-image:url('{{ route('collection.background', 'video-simple') }}')">
+        <h3 id="av-history-title">AV陪伴史</h3>
         <p>收藏與回顧一路陪伴的紀錄。</p>
         <a class="button" href="{{ route('av-papa.calendar') }}">AV陪伴史</a>
-    </section>
-    <section class="card" aria-labelledby="hahaha-set-title" style="background-image:url('{{ route('collection.background', 'jokes-simple') }}')">
-        <h2 id="hahaha-set-title">hahaha笑話集</h2>
+      </section>
+      <section class="card" aria-labelledby="hahaha-set-title" style="background-image:url('{{ route('collection.background', 'jokes-simple') }}')">
+        <h3 id="hahaha-set-title">hahaha笑話集</h3>
         <p>收藏與回顧讓人會心一笑的笑話。</p>
         <a class="button" href="{{ route('hahaha-set.index') }}">hahaha笑話集</a>
+      </section>
     </section>
 </main>
 </body>
