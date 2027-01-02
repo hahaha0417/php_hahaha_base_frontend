@@ -20,6 +20,19 @@
     <div class="eyebrow">MY COLLECTION</div>
     <h1>我的收藏</h1>
     <p class="intro">收藏那些值得回頭翻閱的片刻。</p>
+    <section class="group" aria-labelledby="ink-group-title">
+      <h2 id="ink-group-title">潑墨動畫</h2>
+      <section class="card" aria-labelledby="ink-background-title">
+        <h3 id="ink-background-title">潑墨背景</h3>
+        <p>欣賞墨色在紙面上暈染的動畫。</p>
+        <a class="button" href="{{ url('/backgound/background_splashed_ink') }}">開啟潑墨背景</a>
+      </section>
+      <section class="card" aria-labelledby="ink-text-title">
+        <h3 id="ink-text-title">潑墨文字</h3>
+        <p>自訂文字、字體與潑墨效果，呈現透明背景動畫。</p>
+        <a class="button" href="{{ url('/backgound/background_splashed_text') }}">開啟潑墨文字</a>
+      </section>
+    </section>
     <section class="group" aria-labelledby="menu-group-title">
       <h2 id="menu-group-title">懸浮選單</h2>
       <section class="card" aria-labelledby="menu-base-title">

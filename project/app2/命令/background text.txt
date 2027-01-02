@@ -1,0 +1,128 @@
+1. 請先讀取以下專案快取，作為本次工作的背景：
+
+專案 app
+- D:/web/app/hahaha_base_frontend/project/app/.cache/project-analysis.md
+- D:/web/app/hahaha_base_frontend/project/app/.cache/work-target-analysis.md
+- 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app/.cache/page-node-analysis.md
+
+D:/web/app/hahaha_base_frontend/project/app 對應的網站是 http://127.0.0.1:8090/。
+
+專案 app2
+- D:/web/app/hahaha_base_frontend/project/app2/.cache/project-analysis.md
+- D:/web/app/hahaha_base_frontend/project/app2/.cache/work-target-analysis.md
+- 如需查看頁面節點，再讀取 D:/web/app/hahaha_base_frontend/project/app2/.cache/page-node-analysis.md
+
+D:/web/app/hahaha_base_frontend/project/app2 對應的網站是 http://127.0.0.1:8091/。
+
+請先根據快取定位相關路由、控制器、視圖和測試，再閱讀實際程式碼、完成修改並進行適當驗證。快取可能不是最新狀態，請以目前的程式碼為準。
+
+2. 修改專案2
+
+3. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫
+
+4. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫   要有高級感
+
+5. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫   要有高級感 ，隨機潑墨(在隨機文字附近)
+
+6. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫   要有高級感 ，隨機潑墨(在隨機文字附近)
+墨要自然
+
+7. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫   要有高級感 ，隨機潑墨(在隨機文字附近)
+墨要自然 ，形狀任意(要符合物理學)
+
+8. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫   要有高級感 ，隨機潑墨(在隨機文字附近)
+墨要自然 ，形狀任意(要符合物理學，可以是任意形狀，深淺)
+
+9. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫   要有高級感 ，隨機潑墨(在隨機文字附近)
+墨要自然 ，形狀任意(要符合物理學，可以是任意形狀，深淺)
+點空白鍵 可以輸入文字 textarea，一行一行present(逗號分隔)
+
+10. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫   要有高級感 ，隨機潑墨(在隨機文字附近)
+墨要自然 ，形狀任意(要符合物理學，可以是任意形狀，深淺)
+點空白鍵 可以輸入文字 textarea，一行一行present(逗號分隔，連續顯示，要有節拍)
+
+11. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+幫我做1920*1080 潑墨動畫   要有高級感 ，隨機潑墨(在隨機文字附近)
+墨要自然 ，形狀任意(要符合物理學，可以是任意形狀，深淺)
+點空白鍵 可以輸入文字 textarea，一行一行present(逗號分隔，連續顯示，要有節拍)
+要怎樣才能向你連續三組文字
+
+12. 我希望畫面上同時保留三組文字，依照節拍一組一組出現，並在每組文字附近隨機潑墨。
+
+13. 我希望畫面上同時保留n組(1行2~5組)文字，依照節拍一組一組出現，並在每組文字附近隨機潑墨。
+
+14. 我希望畫面上同時保留n組(1行2~5組(自動隨機))文字，依照節拍出現，並在每組文字附近隨機潑墨。
+n組完換行重新一輪
+
+15. 顯示要像你預設那樣
+
+16. 位置任意隨機，不要排序
+
+17. 1loop1行n組(，分隔)
+
+18. 1 loop要連續(間隔太大)
+下輪畫面要清空
+
+19. [http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+面板要可以儲存設定在/public/app2/file/animal_text/animal_text.josn
+
+20. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+給我15總種動畫效果
+
+參考
+[http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+
+21. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+給我15種動畫效果(指的是潑墨動畫那種)
+
+參考
+[http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+
+22. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+文字要可以設定大小，同種動畫效果每次要有些差異
+
+23. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+背景要透明
+
+24. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+字給我15種不同樣式和顏色
+
+25. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+字給我15種不同樣式和顏色，字體也給我15種 5種基本其他特殊的(ex.少女體)
+
+26. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+可以存多種設定檔，用GET參數選擇
+
+27. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+可以存多種設定檔，用GET參數選擇
+設定檔在面板要可以設定
+
+28. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text) 字要在墨下層
+
+29. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+字體沒變
+
+30. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+設定檔要可選和可輸入
+
+31. [http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+字要有些刻痕或紋路
+
+32. [http://127.0.0.1:8091/](http://127.0.0.1:8091/)
+新增外層區塊 加入
+[http://127.0.0.1:8091/backgound/background_splashed_ink](http://127.0.0.1:8091/backgound/background_splashed_ink)
+[http://127.0.0.1:8091/backgound/background_splashed_text](http://127.0.0.1:8091/backgound/background_splashed_text)
+
+33. [http://127.0.0.1:8091/memu/base](http://127.0.0.1:8091/memu/base)
+iframe不要有綠框
+
+34. [http://127.0.0.1:8091/memu/base](http://127.0.0.1:8091/memu/base)
+頁面不要有綠框

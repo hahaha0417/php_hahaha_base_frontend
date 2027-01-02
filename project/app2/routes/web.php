@@ -5,10 +5,16 @@ use App\Http\Controllers\FbPostController;
 use App\Http\Controllers\AvPapaController;
 use App\Http\Controllers\HahahaSetController;
 use App\Http\Controllers\MenuBaseController;
+use App\Http\Controllers\AnimalTextController;
 
 Route::get('/', function () {
     return view('welcome');
 });
+
+Route::get('/backgound/background_splashed_ink', [AnimalTextController::class, 'index']);
+Route::post('/backgound/background_splashed_ink/settings', [AnimalTextController::class, 'save'])->name('animal-text.save');
+Route::get('/backgound/background_splashed_text', [AnimalTextController::class, 'textIndex']);
+Route::post('/backgound/background_splashed_text/settings', [AnimalTextController::class, 'saveText'])->name('animal-text.effects.save');
 
 Route::get('/memu/base', [MenuBaseController::class, 'index'])->name('memu.base');
 Route::get('/memu/base/setting', [MenuBaseController::class, 'setting'])->name('memu.setting');
